@@ -1,6 +1,34 @@
 {
-  "latest": "fw-v0.10.20",
+  "latest": "fw-v0.10.21",
   "releases": [
+    {
+      "version": "fw-v0.10.21",
+      "date": "2026-12-07",
+      "notes": "修复手机连接 Wi-Fi 热点时 sys_evt 任务栈溢出导致重启的问题（mdns_lite_announce 异步化 + sys_evt/mdns 栈扩容至 4KB）",
+      "chip": "ESP32-C5HF4",
+      "parts": [
+        {
+          "name": "Bootloader",
+          "address": 8192,
+          "path": "fw-v0.10.21/bootloader.bin"
+        },
+        {
+          "name": "Partition Table",
+          "address": 32768,
+          "path": "fw-v0.10.21/partition-table.bin"
+        },
+        {
+          "name": "OTA Data",
+          "address": 65536,
+          "path": "fw-v0.10.21/ota_data_initial.bin"
+        },
+        {
+          "name": "InkFrame App",
+          "address": 131072,
+          "path": "fw-v0.10.21/inkframe.bin"
+        }
+      ]
+    },
     {
       "version": "fw-v0.10.20",
       "date": "2026-12-06",
@@ -113,7 +141,5 @@
         }
       ]
     }
-  ],
-  "version": "fw-v0.10.21",
-  "notes": "修复手机连接 Wi-Fi 热点时 sys_evt 任务栈溢出导致重启的问题"
+  ]
 }
