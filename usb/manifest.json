@@ -1,6 +1,18 @@
 {
-  "latest": "fw-v0.10.17",
+  "latest": "fw-v0.10.18",
   "releases": [
+    {
+      "version": "fw-v0.10.18",
+      "date": "2026-12-06",
+      "notes": "新增 album thumb 快速提取 60x90 六色缩略图，支持网页端相册直接显示缩略图预览",
+      "chip": "ESP32-C5HF4",
+      "parts": [
+        { "name": "Bootloader", "address": 8192, "path": "fw-v0.10.18/bootloader.bin" },
+        { "name": "Partition Table", "address": 32768, "path": "fw-v0.10.18/partition-table.bin" },
+        { "name": "OTA Data", "address": 65536, "path": "fw-v0.10.18/ota_data_initial.bin" },
+        { "name": "InkFrame App", "address": 131072, "path": "fw-v0.10.18/inkframe.bin" }
+      ]
+    },
     {
       "version": "fw-v0.10.17",
       "date": "2026-12-06",
