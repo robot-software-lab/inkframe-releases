@@ -7,10 +7,26 @@
       "notes": "10.8KB RAM .bw2 预览缓存（按键到开始刷屏仅 0.30s）+ 110 帧极速 2-Row LUT4（DRF 1.12s，总切图 1.66s）",
       "chip": "ESP32-C5HF4",
       "parts": [
-        { "name": "Bootloader", "address": 8192, "path": "fw-v0.10.20/bootloader.bin" },
-        { "name": "Partition Table", "address": 32768, "path": "fw-v0.10.20/partition-table.bin" },
-        { "name": "OTA Data", "address": 65536, "path": "fw-v0.10.20/ota_data_initial.bin" },
-        { "name": "InkFrame App", "address": 131072, "path": "fw-v0.10.20/inkframe.bin" }
+        {
+          "name": "Bootloader",
+          "address": 8192,
+          "path": "fw-v0.10.20/bootloader.bin"
+        },
+        {
+          "name": "Partition Table",
+          "address": 32768,
+          "path": "fw-v0.10.20/partition-table.bin"
+        },
+        {
+          "name": "OTA Data",
+          "address": 65536,
+          "path": "fw-v0.10.20/ota_data_initial.bin"
+        },
+        {
+          "name": "InkFrame App",
+          "address": 131072,
+          "path": "fw-v0.10.20/inkframe.bin"
+        }
       ]
     },
     {
@@ -19,10 +35,26 @@
       "notes": "4K 实测 2-Row S25->K25 + W110 快切波形：零残影、零黄偏、纯中性黑白（DRF 2.63s），含相册缩略图与开机自刷",
       "chip": "ESP32-C5HF4",
       "parts": [
-        { "name": "Bootloader", "address": 8192, "path": "fw-v0.10.19/bootloader.bin" },
-        { "name": "Partition Table", "address": 32768, "path": "fw-v0.10.19/partition-table.bin" },
-        { "name": "OTA Data", "address": 65536, "path": "fw-v0.10.19/ota_data_initial.bin" },
-        { "name": "InkFrame App", "address": 131072, "path": "fw-v0.10.19/inkframe.bin" }
+        {
+          "name": "Bootloader",
+          "address": 8192,
+          "path": "fw-v0.10.19/bootloader.bin"
+        },
+        {
+          "name": "Partition Table",
+          "address": 32768,
+          "path": "fw-v0.10.19/partition-table.bin"
+        },
+        {
+          "name": "OTA Data",
+          "address": 65536,
+          "path": "fw-v0.10.19/ota_data_initial.bin"
+        },
+        {
+          "name": "InkFrame App",
+          "address": 131072,
+          "path": "fw-v0.10.19/inkframe.bin"
+        }
       ]
     },
     {
@@ -31,10 +63,26 @@
       "notes": "新增 album thumb 快速提取 60x90 六色缩略图，支持网页端相册直接显示缩略图预览",
       "chip": "ESP32-C5HF4",
       "parts": [
-        { "name": "Bootloader", "address": 8192, "path": "fw-v0.10.18/bootloader.bin" },
-        { "name": "Partition Table", "address": 32768, "path": "fw-v0.10.18/partition-table.bin" },
-        { "name": "OTA Data", "address": 65536, "path": "fw-v0.10.18/ota_data_initial.bin" },
-        { "name": "InkFrame App", "address": 131072, "path": "fw-v0.10.18/inkframe.bin" }
+        {
+          "name": "Bootloader",
+          "address": 8192,
+          "path": "fw-v0.10.18/bootloader.bin"
+        },
+        {
+          "name": "Partition Table",
+          "address": 32768,
+          "path": "fw-v0.10.18/partition-table.bin"
+        },
+        {
+          "name": "OTA Data",
+          "address": 65536,
+          "path": "fw-v0.10.18/ota_data_initial.bin"
+        },
+        {
+          "name": "InkFrame App",
+          "address": 131072,
+          "path": "fw-v0.10.18/inkframe.bin"
+        }
       ]
     },
     {
@@ -43,11 +91,29 @@
       "notes": "开机自动刷新当前相册照片（支持随时按 BOOT 键打断）、彻底移除原厂 HueLeaf 内嵌网页/白屏/旋转遗留逻辑（省 86KB Flash）",
       "chip": "ESP32-C5HF4",
       "parts": [
-        { "name": "Bootloader", "address": 8192, "path": "fw-v0.10.17/bootloader.bin" },
-        { "name": "Partition Table", "address": 32768, "path": "fw-v0.10.17/partition-table.bin" },
-        { "name": "OTA Data", "address": 65536, "path": "fw-v0.10.17/ota_data_initial.bin" },
-        { "name": "InkFrame App", "address": 131072, "path": "fw-v0.10.17/inkframe.bin" }
+        {
+          "name": "Bootloader",
+          "address": 8192,
+          "path": "fw-v0.10.17/bootloader.bin"
+        },
+        {
+          "name": "Partition Table",
+          "address": 32768,
+          "path": "fw-v0.10.17/partition-table.bin"
+        },
+        {
+          "name": "OTA Data",
+          "address": 65536,
+          "path": "fw-v0.10.17/ota_data_initial.bin"
+        },
+        {
+          "name": "InkFrame App",
+          "address": 131072,
+          "path": "fw-v0.10.17/inkframe.bin"
+        }
       ]
     }
-  ]
+  ],
+  "version": "fw-v0.10.21",
+  "notes": "修复手机连接 Wi-Fi 热点时 sys_evt 任务栈溢出导致重启的问题"
 }
