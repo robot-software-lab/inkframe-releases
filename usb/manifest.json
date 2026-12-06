@@ -1,6 +1,34 @@
 {
-  "latest": "fw-v0.10.21",
+  "latest": "fw-v0.10.22",
   "releases": [
+    {
+      "version": "fw-v0.10.22",
+      "date": "2026-12-07",
+      "notes": "释放 25KB HP SRAM 并改用纯 SoftAP 模式，彻底修复手机连接 Wi-Fi 热点时的 OOM 崩溃重启（BLE+AP 共存剩余 39.7KB 堆内存）",
+      "chip": "ESP32-C5HF4",
+      "parts": [
+        {
+          "name": "Bootloader",
+          "address": 8192,
+          "path": "fw-v0.10.22/bootloader.bin"
+        },
+        {
+          "name": "Partition Table",
+          "address": 32768,
+          "path": "fw-v0.10.22/partition-table.bin"
+        },
+        {
+          "name": "OTA Data",
+          "address": 65536,
+          "path": "fw-v0.10.22/ota_data_initial.bin"
+        },
+        {
+          "name": "InkFrame App",
+          "address": 131072,
+          "path": "fw-v0.10.22/inkframe.bin"
+        }
+      ]
+    },
     {
       "version": "fw-v0.10.21",
       "date": "2026-12-07",
